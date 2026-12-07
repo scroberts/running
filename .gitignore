@@ -8,3 +8,11 @@ static
 .DS_Store
 .venv/
 *.lock
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# OS / editor
+Thumbs.db
+~$*
